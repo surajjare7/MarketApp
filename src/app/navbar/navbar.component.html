@@ -1,0 +1,14 @@
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo"><b>Market Place</b></a>
+            <ul class="nav-links">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Start Exploring</a></li>
+				<button (click)="openModal()" href="#" class="btn-outline">Join</button>
+                <app-auth-modal *ngIf="isModalVisible" (close)="closeModal()"></app-auth-modal>
+            </ul>
+        </div>
+    </nav>
+</header>
+

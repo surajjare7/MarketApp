@@ -1,14 +1,15 @@
 import { Component } from '@angular/core';
-import { AuthModalComponent } from '../auth-modal/auth-modal.component';
 import { NgIf } from '@angular/common';
+import { AuthModalComponent } from '../auth-modal/auth-modal.component';
 
 @Component({
   selector: 'app-landing-page',
   standalone: true,
   imports: [NgIf, AuthModalComponent],
   templateUrl: './landing-page.component.html',
-  styleUrl: './landing-page.component.css'
+  styleUrls: ['./landing-page.component.css']
 })
+
 export class LandingPageComponent {
   isModalVisible = false;
 
@@ -19,5 +20,4 @@ export class LandingPageComponent {
   closeModal() {
     this.isModalVisible = false;
   }
-
 }

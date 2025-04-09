@@ -7,7 +7,7 @@ import { LandingPageComponent } from './landing-page/landing-page.component';
 export const routes: Routes = [
 	{ path: '', redirectTo: 'landingPage', pathMatch: 'full' },
 	{ path: 'landingPage', component: LandingPageComponent },
-	{ path: 'floaterOnboarding', component: FloaterOnboardingComponent }	
+	{ path: 'floaterOnboarding', component: FloaterOnboardingComponent }
 ];
 
 
